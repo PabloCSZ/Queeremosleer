@@ -1,0 +1,47 @@
+---
+title: "Libros Leidos"
+---
+
+## ¿Que hemos leido hasta ahora?
+
+![](images/malas.webp){fig-align="center" width="50%"}
+
+### Las Malas
+
+Autora: Camila Sosa Villada Año: 2019 Resumen: Esta novela semiautobiográfica sigue a una joven trans que se muda a la ciudad de Córdoba, Argentina, y se une a una familia elegida de trabajadoras sexuales trans que navegan las duras realidades del Parque Sarmiento. Mezclando realismo descarnado con elementos mágicos, la historia captura la intensa vulnerabilidad, la violencia y la profunda hermandad de estas mujeres. La historia sirve como un manifiesto feroz y poético de supervivencia, rabia y alegría trans en un mundo fuertemente marginado.
+
+![](images/genero.webp){fig-align="center" width="50%"}
+
+### El género en disputa
+
+Autora: Judith Butler Año: 1990 Resumen: Este texto fundacional de la teoría queer desafía la suposición de que el género es una realidad natural determinada por la biología, argumentando que es un acto performativo. La autora expone cómo las normas sociales imponen las categorías binarias de hombre y mujer a través de la repetición obligatoria de comportamientos y expresiones. Al deconstruir estas suposiciones, el libro abre nuevas posibilidades radicales para identidades subversivas y el desmantelamiento de las estructuras heteronormativas.
+
+![](images/ursula.webp){fig-align="center" width="50%"}
+
+### La mano izquierda de la oscuridad
+
+Autora: Ursula K. Le Guin Año: 1969 Resumen: Un enviado humano llamado Genly Ai viaja al gélido planeta de Gethen para invitar a su civilización a unirse a una coalición intergaláctica. Lucha por desenvolverse en una sociedad sin género fijo, ya que los gethenianos son ambisexuales y solo adoptan atributos masculinos o femeninos durante unos pocos días al mes. A través de su peligroso viaje por el hielo, la novela explora profundamente la dualidad, los prejuicios y la naturaleza de la conexión humana más allá de los binarismos de género.
+
+![](images/poli.webp){fig-align="center" width="50%"}
+
+### Pensamiento monógamo, terror poliamoroso
+
+Autora: Brigitte Vasallo Año: 2018 Resumen: La autora argumenta que la monogamia no es una practica, sino un sistema impuesto, el cual opera como una herramienta de control capitalista y patriarcal más que una inclinación humana natural. Critica cómo incluso las relaciones no monógamas o poliamorosas a menudo replican las mismas dinámicas neoliberales y consumistas si carecen de una verdadera base de comunidad y cuidado mutuo. Finalmente, el libro aboga por desmantelar las jerarquías relacionales y construir amplias redes de afecto que resistan el aislamiento sistémico.
+
+![](images/casa.webp){fig-align="center" width="50%"}
+
+### En La Casa de los Sueños
+
+Autora: Carmen Maria Machado Año: 2019 Resumen: A partir de una serie desorganizada de recuerdos (como la memoria misma), la autora disecciona su desgarradora experiencia de abuso físico y psicológico dentro de una relación sáfica. Utilizando una estructura fragmentada que desafía los géneros literarios, emplea diferentes tropos narrativos —desde el terror de casas encantadas hasta el estilo de "elige tu propia aventura"— para darle sentido al trauma. El libro no solo narra su supervivencia personal, sino que también rompe el silencio histórico que rodea la violencia doméstica en las parejas Queer.
+
+![](images/bruno.webp){fig-align="center" width="50%"}
+
+### Todo lo que me escondieron es todo lo que soy
+
+Autor: Bruno León Año: 2024 Resumen: Este libro funciona como testimonio personal donde se explora el viaje de autodescubrimiento y transición del autor como hombre trans. Entrelazando su propia experiencia vivida con la historia más amplia de la comunidad trans, el libro examina temas de apoyo colectivo, normas de género y la imposición del CIStema. Actúa como un manifiesto accesible y tierno de desobediencia y una guía de supervivencia para comprender la realidad trans masculina.
+
+![](images/tesis.webp){fig-align="center" width="50%"}
+
+### Tesis sobre una domesticación
+
+Autora: Camila Sosa Villada Año:2019 Resumen: Está historia retrata la vida de una exitosa actriz trans que lo ha alcanzado todo. Es el sueño cumplido de una estabilidad prohibida para las personas trans. Pero ¿Cual es el precio a pagar por encajar en el sistema? ¿Realmente seremos felices si cumplimos nuestros sueños? ¿Que ocurre cuando el espíritu indomable de una persona trans es domesticado?

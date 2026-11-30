@@ -1,0 +1,15 @@
+---
+title: "Contactanos"
+---
+
+## Redes Sociales
+
+Si tienes alguna duda personal acerca del club, los libros que leemos, o como puedes participar, escribenos por Instagram a "orgullocriticocordoba"
+
+[![](images/IMG_20261105_110715_379.webp){fig-align="center" width="50%"}](https://www.instagram.com/orgullocriticocordoba/)
+
+O a traves de Mastodon al Mercao Social La Tejedora
+
+[![](images/teje2.webp){fig-align="center" width="50%"}](https://masto.es/@latejedora_mercaosocial)
+
+o por correo al electrico al: info\@latejedora.org

@@ -1,0 +1,19 @@
+project:
+  type: website
+  resources:
+    - "!/.quarto/" # this tells the publisher to completely ignore the hidden cache
+website:
+  navbar:
+    background: primary
+    left:
+    - href: index.qmd
+      text: Home
+    - Proximos_libros.qmd
+    - Libros_leidos.qmd
+    - Contactanos.qmd
+
+format:
+  html:
+    theme: minty # Built-in themes: litera, darkly, flatly, minty
+    css: styles.css
+    toc: false # Set to true if your pages have long sections you want to link to

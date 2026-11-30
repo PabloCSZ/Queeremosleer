@@ -1,0 +1,8 @@
+.Rproj.user/
+.quarto/
+_site/
+.Rproj.user/
+image_shrinking.R
+raw_images/
+/.quarto/
+**/*.quarto_ipynb
